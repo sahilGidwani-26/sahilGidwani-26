@@ -1,113 +1,283 @@
-<div align="center">
+<!-- ╔══════════════════════════════════════════════════════════════╗ -->
+<!--                    HEADER · WAVE + TYPING                    -->
+<!-- ╚══════════════════════════════════════════════════════════════╝ -->
 
-# 💫 Hi, I'm Sahil Gidwani 👋
+<a href="https://github.com/sahilGidwani-26">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:00f7ff&height=220&section=header&text=Sahil%20Gidwani&fontColor=ffffff&fontSize=58&fontAlignY=38&desc=Full%20Stack%20Developer%20·%20MERN%20Stack%20·%20Java%20%26%20DSA&descAlignY=62&descSize=16&animation=fadeIn" />
+</a>
 
-**Full Stack Developer | MERN Stack | Java & DSA**
+<p align="center">
+  <a href="https://github.com/sahilGidwani-26">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=700&color=00F7FF&center=true&vCenter=true&width=760&lines=Full+Stack+Developer;MERN+Stack+Engineer;Building+Scalable+Web+Applications;Java+%7C+DSA+%7C+250%2B+LeetCode;React+%7C+Node.js+%7C+MongoDB;Always+Learning+New+Technologies" />
+  </a>
+</p>
 
-*Building scalable web applications, one commit at a time* 🚀
+<br/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/sahil-gidwani-609b2b307)
-[![Portfolio](https://img.shields.io/badge/Portfolio-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7)](https://sahilgidwaniportfolio.netlify.app/)
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/gidwani234/)
-[![Email](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gidwanisahil80@gmail.com)
+## `~/whoami`
 
-</div>
+```ts
+const sahil = {
+  role: "Full Stack Developer",
 
----
+  focus: [
+    "MERN Stack Development",
+    "System Design",
+    "Backend Architecture",
+    "AI-Powered Applications"
+  ],
 
-## 🧑‍💻 About Me
+  building: [
+    "Production-Level Web Applications",
+    "REST APIs",
+    "Real-Time Communication Apps",
+    "CRM Systems"
+  ],
 
-- 🔭 Currently working on **MERN Stack projects**
+  frontend: [
+    "React.js",
+    "Redux",
+    "TypeScript",
+    "Material UI",
+    "Tailwind CSS",
+    "Bootstrap"
+  ],
+
+  backend: [
+    "Node.js",
+    "Express.js",
+    "Socket.io",
+    "WebRTC"
+  ],
+
+  databases: [
+    "MongoDB",
+    "MySQL"
+  ],
+
+  languages: [
+    "JavaScript (ES6+)",
+    "Java (DSA)",
+    "TypeScript",
+    "Python (basics)"
+  ],
+
+  mindset: "clean code > quick fixes",
+
+  fuel: [
+    "problem solving",
+    "hackathons",
+    "building real-world projects"
+  ]
+};
+```
+
+<br/>
+
+## `~/about-me`
+
+- 🚀 Currently working on **MERN Stack projects** at Indux Technology
 - 🌱 Currently learning **Advanced Backend & System Design**
-- 👯 Looking to collaborate on **Open Source & Full Stack Projects**
+- 🤝 Looking to collaborate on **Open Source & Full Stack Projects**
 - 💬 Ask me about **React, Node.js, Express, MongoDB, JavaScript**
 - ⚡ Fun fact: I enjoy solving **DSA problems** and building real-world projects
+- 🏆 Solved **250+ LeetCode problems** | Participated in **5+ hackathons**
 
----
+<br/>
 
-## 🛠️ Tech Stack
+## `~/stack`
 
-### Languages
-![Java](https://img.shields.io/badge/Java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![TypeScript](https://img.shields.io/badge/TypeScript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+<table>
+<tr>
+<td valign="top" width="50%">
 
 ### Frontend
-![React](https://img.shields.io/badge/React-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![TailwindCSS](https://img.shields.io/badge/TailwindCSS-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white)
-![Redux](https://img.shields.io/badge/Redux-%23593d88.svg?style=for-the-badge&logo=redux&logoColor=white)
-![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white)
-![React Query](https://img.shields.io/badge/React%20Query-FF4154?style=for-the-badge&logo=react%20query&logoColor=white)
-![React Hook Form](https://img.shields.io/badge/React%20Hook%20Form-%23EC5990.svg?style=for-the-badge&logo=reacthookform&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white)
+<p>
+<img src="https://skillicons.dev/icons?i=react,typescript,redux,html,css,tailwind,materialui,bootstrap" />
+</p>
 
-### Backend & Database
-![Node.js](https://img.shields.io/badge/Node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB)
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
+### Backend
+<p>
+<img src="https://skillicons.dev/icons?i=nodejs,express" />
+</p>
 
-### Tools & Deployment
-![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white)
-![Netlify](https://img.shields.io/badge/Netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7)
-![Render](https://img.shields.io/badge/Render-%2346E3B7.svg?style=for-the-badge&logo=render&logoColor=white)
+</td>
 
----
+<td valign="top" width="50%">
 
-## 📊 GitHub Stats
+### Database
+<p>
+<img src="https://skillicons.dev/icons?i=mongodb,mysql" />
+</p>
 
-<div align="center">
+### Languages & Tools
+<p>
+<img src="https://skillicons.dev/icons?i=javascript,java,python,git,github,vscode,figma,postman" />
+</p>
 
-<img src="https://github-readme-stats.vercel.app/api?username=sahilGidwani-26&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&show_icons=true" alt="GitHub Stats" />
-
-<br/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=sahilGidwani-26&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</td>
+</tr>
+</table>
 
 <br/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sahilGidwani-26&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&layout=compact" alt="Top Languages" />
+## `~/experience`
 
-</div>
+```yaml
+Company: Indux Technology
+Role: Full Stack Developer Intern
+Duration: Aug 2025 – Present
+Location: Pune, India
+Tech Stack:
+  - TypeScript, React.js, Redux, Material UI
+  - Node.js, Express.js, MongoDB, REST APIs
+  - Git / GitHub
+
+Highlights:
+  - Contributed to 3 production-level apps: Indux CRM, MagikPro, Mini CRM
+  - Built responsive frontend interfaces with React.js & Redux
+  - Developed and integrated REST APIs using Node.js & MongoDB
+  - Worked on CRM modules: lead management, task tracking, customer handling
+  - Implemented auth, CRUD, form validation, and role-based access control
+```
+
+<br/>
+
+## `~/projects`
+
+### 🤖 ResumeAI – AI-Powered Resume & Career Platform
+> Feb 2026 – March 2026
+
+- Built a full-stack AI platform for resume analysis, ATS scoring & career assistance
+- Features: AI portfolio analyzer, mock interview prep, roadmap generation, interview Q&A
+- AI resume builder capable of generating professional resumes dynamically
+- Skill detection, improvement suggestions & personalized career guidance
+
+**Tech Stack:** `React.js` `Node.js` `Express.js` `MongoDB` `Redux` `Tailwind CSS` `REST APIs`
 
 ---
 
-## 🏆 GitHub Trophies
+### 🏥 MedGuide AI – AI-Powered Healthcare Platform
+> April 2026 – May 2026
 
-<div align="center">
+- Full-stack healthcare platform with symptom analysis & emergency support
+- Nearby hospital detection, interactive live maps using OpenStreetMap APIs
+- AI chatbot assistance, voice input support, real-time communication via Socket.io
+- JWT authentication, report uploads, role-based access control
 
-![](https://github-profile-trophy.vercel.app/?username=sahilGidwani-26&theme=tokyonight&no-frame=true&no-bg=false&margin-w=6&column=4)
-
-</div>
-
----
-
-## 🔝 Top Contributed Repositories
-
-<div align="center">
-
-![](https://github-contributor-stats.vercel.app/api?username=sahilGidwani-26&limit=5&theme=tokyonight&combine_all_yearly_contributions=true)
-
-</div>
+**Tech Stack:** `React.js` `Node.js` `Express.js` `MongoDB` `Socket.io` `Tailwind CSS` `REST APIs`
 
 ---
 
-### ✍️ Dev Quote of the Day
+### 📹 Video Conferencing Website
+> Sep 2025 – Nov 2025
 
-<div align="center">
+- Zoom-like video conferencing app using MERN, WebRTC & Socket.io
+- Features: Real-time audio/video, chat, screen sharing, participant control
 
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
+**Tech Stack:** `MERN` `WebRTC` `Socket.io`
 
-</div>
+<br/>
 
----
+## `~/mindset`
 
-<div align="center">
+```mermaid
+%%{init: {'theme':'dark','themeVariables':{'primaryColor':'#0d1117','primaryTextColor':'#00f7ff','primaryBorderColor':'#00f7ff','lineColor':'#00f7ff','fontFamily':'JetBrains Mono'}}}%%
+flowchart LR
+    A([Problem]):::n --> B([System Design]):::n
+    B --> C([Architecture]):::n
+    C --> D([Build]):::n
+    D --> E([Scale]):::n
+    E --> F([Optimize]):::n
+    F -.feedback.-> A
 
-[![](https://visitcount.itsvg.in/api?id=sahilGidwani-26&icon=2&color=6)](https://visitcount.itsvg.in)
+    classDef n fill:#161b22,stroke:#00f7ff,stroke-width:1.5px,color:#e6edf3;
+```
 
-*Thanks for visiting my profile! Feel free to reach out.* 😊
+<br/>
 
-</div>
+## `~/achievements`
+
+```yaml
+- 250+ LeetCode problems solved
+- 5+ full-stack projects including real-time video conferencing & AI assistant
+- 35+ GitHub repositories (MERN, WebRTC, ML projects)
+- 5+ hackathons: EY Techathon, Adobe India Hackathon, Tata Imagination Challenge
+```
+
+<br/>
+
+## `~/certifications`
+
+```yaml
+- MERN Stack Development – Apna College (2025)
+- Programming Essentials of Python – CRISP
+- IT Industry Overview & Trending Technologies – TCS (2025)
+- Oracle Cloud Infrastructure 2025 Certified AI Foundation Associate – Oracle
+```
+
+<br/>
+
+## `~/github-analytics`
+
+<p align="center">
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=sahilGidwani-26&show_icons=true&hide_border=true&bg_color=0d1117&title_color=00f7ff&icon_color=00f7ff&text_color=e6edf3" />
+</p>
+
+<p align="center">
+  <img height="180" src="https://streak-stats.demolab.com?user=sahilGidwani-26&hide_border=true&background=0d1117&stroke=00f7ff&ring=00f7ff&fire=00f7ff&currStreakLabel=00f7ff&sideLabels=e6edf3&currStreakNum=e6edf3&dates=8b949e&sideNums=e6edf3" />
+</p>
+
+<p align="center">
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sahilGidwani-26&layout=compact&hide_border=true&bg_color=0d1117&title_color=00f7ff&text_color=e6edf3" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=sahilGidwani-26&bg_color=0d1117&color=00f7ff&line=1f6feb&point=ffffff&area=true&hide_border=true&custom_title=Contribution+Graph" />
+</p>
+
+<br/>
+
+## `~/currently-learning`
+
+```yaml
+- Advanced Backend Architecture
+- System Design
+- MongoDB Optimization
+- TypeScript (Advanced)
+- WebRTC & Real-Time Systems
+```
+
+<br/>
+
+## `~/connect`
+
+<p align="center">
+  <a href="mailto:gidwanisahil80@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-0d1117?style=for-the-badge&logo=gmail&logoColor=00f7ff&labelColor=0d1117" />
+  </a>
+
+  <a href="https://linkedin.com/in/sahil-gidwani">
+    <img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=00f7ff&labelColor=0d1117" />
+  </a>
+
+  <a href="https://github.com/sahilGidwani-26">
+    <img src="https://img.shields.io/badge/GitHub-0d1117?style=for-the-badge&logo=github&logoColor=00f7ff&labelColor=0d1117" />
+  </a>
+
+  <a href="https://sahilgidwaniportfolio.netlify.app/">
+    <img src="https://img.shields.io/badge/Portfolio-0d1117?style=for-the-badge&logo=netlify&logoColor=00f7ff&labelColor=0d1117" />
+  </a>
+
+  <a href="https://leetcode.com/sahilgidwani">
+    <img src="https://img.shields.io/badge/LeetCode-0d1117?style=for-the-badge&logo=leetcode&logoColor=00f7ff&labelColor=0d1117" />
+  </a>
+</p>
+
+<br/>
+
+<p align="center">
+  <i><b>Code. Learn. Build. Repeat.</b></i>
+</p>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00f7ff,50:1f6feb,100:0d1117&height=120&section=footer" width="100%" />
