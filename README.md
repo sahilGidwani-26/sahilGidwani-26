@@ -48,6 +48,7 @@ const sahil = {
     "Express.js",
     "Socket.io",
     "WebRTC"
+    "Spirng Boot"
   ],
 
   databases: [
@@ -81,7 +82,7 @@ const sahil = {
 - 🤝 Looking to collaborate on **Open Source & Full Stack Projects**
 - 💬 Ask me about **React, Node.js, Express, MongoDB, JavaScript**
 - ⚡ Fun fact: I enjoy solving **DSA problems** and building real-world projects
-- 🏆 Solved **250+ LeetCode problems** | Participated in **5+ hackathons**
+- 🏆 Participated in **10+ hackathons**
 
 <br/>
 
